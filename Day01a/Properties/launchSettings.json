@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Day01a": {
+      "commandName": "Project",
+      "commandLineArgs": "<C:\\Users\\barry\\source\\repos\\AdventOfCode2026\\Day01Test.dat"
+    }
+  }
+}

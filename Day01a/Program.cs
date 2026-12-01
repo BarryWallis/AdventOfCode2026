@@ -1,0 +1,35 @@
+﻿/* 
+ * Read standard input and determine the product of the top three numbers in the input.
+ */
+using System.Net.Http.Headers;
+
+string? line;
+Dictionary<int, int> numbers = [with(1000)];
+while ((line = Console.ReadLine()) is not null)
+{
+    // Process the input line
+    if (int.TryParse(line, out int number))
+    {
+        if (numbers.ContainsKey(number))
+        {
+            numbers[number]++;
+        }
+        else
+        {
+            numbers[number] = 1;
+        }
+    }
+}
+
+IEnumerable<KeyValuePair<int, int>> largestThreeEntries = numbers
+    .OrderByDescending(entry => entry.Value)
+    .Take(3);
+
+int product = 1;
+foreach (KeyValuePair<int, int> entry in largestThreeEntries)
+{
+    product *= entry.Key;
+}
+Console.WriteLine(product);
+
+

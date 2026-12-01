@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Day01/">
+    <File Path="Day01.dat" />
+    <File Path="Day01Test.dat" />
+    <Project Path="Day01a/Day01a.csproj" />
+  </Folder>
+</Solution>

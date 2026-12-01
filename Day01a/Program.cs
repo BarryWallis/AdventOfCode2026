@@ -10,9 +10,9 @@ while ((line = Console.ReadLine()) is not null)
     // Process the input line
     if (int.TryParse(line, out int number))
     {
-        if (numbers.ContainsKey(number))
+        if (numbers.TryGetValue(number, out int value1))
         {
-            numbers[number]++;
+            numbers[number] = ++value1;
         }
         else
         {
@@ -22,7 +22,7 @@ while ((line = Console.ReadLine()) is not null)
 }
 
 IEnumerable<KeyValuePair<int, int>> largestThreeEntries = numbers
-    .OrderByDescending(entry => entry.Value)
+    .OrderByDescending(static entry => entry.Value)
     .Take(3);
 
 int product = 1;

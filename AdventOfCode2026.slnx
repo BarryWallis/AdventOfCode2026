@@ -3,5 +3,6 @@
     <File Path="Day01.dat" />
     <File Path="Day01Test.dat" />
     <Project Path="Day01a/Day01a.csproj" />
+    <Project Path="Day01b/Day01b.csproj" Id="fe525c9b-5c04-463a-bbe3-9fa3b8cefc69" />
   </Folder>
 </Solution>

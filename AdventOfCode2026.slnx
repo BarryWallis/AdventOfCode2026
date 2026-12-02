@@ -8,5 +8,6 @@
   <Folder Name="/Day02/">
     <File Path="Day02.dat" />
     <Project Path="Day02a/Day02a.csproj" Id="1d1543ce-8c42-49aa-aee6-2ec5e28cd306" />
+    <Project Path="Day02b/Day02b.csproj" Id="d5360e7e-e47b-4cf7-96b5-eb8cddc82f44" />
   </Folder>
 </Solution>
